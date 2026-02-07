@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "name": "Ninja",
+    "followers": 18000000,
+    "isLive": true,
+    "createdAt": "2022-01-10",
+    "games": ["Fortnite", "Valorant"]
+  }
+]
